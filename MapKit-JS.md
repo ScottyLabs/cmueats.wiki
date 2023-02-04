@@ -1,0 +1,3 @@
+CMUEats uses [MapKit JS](https://maps.developer.apple.com/), the library developed by Apple to integrate Apple Maps on web pages.
+
+Every time CMUEats is deployed on Netlify (on the production environment or for branch previews), a token is generated using a [Netlify plugin](https://github.com/Nicolapps/netlify-plugin-mapkitjs-token). That token is only valid for the URL of the specific deployment context.
